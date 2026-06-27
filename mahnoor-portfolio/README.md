@@ -13,7 +13,7 @@ later on the page.
 
 ## Live Demo
 
-`Add your Vercel/Netlify link here after deploying`
+`https://mahnoor-portfolio-one.vercel.app/`
 
 ## Technologies Used
 
